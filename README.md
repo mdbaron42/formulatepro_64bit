@@ -20,3 +20,19 @@ To get this to compile and build, I did the following:
 All of those changes are already done in the .xcodeproj folder in this repository. It should now build successfully, although there are a great many warnings about deprecated functions, plus a couple of warnings about incorrectly cast variables that I felt could be ignored as they must have been there in the original compiled app, and it was not worth my time learning Obj C to fix them ;-)
 
 ## Big thank you to adlr for the original app!
+
+---
+
+## Native Apple Silicon Version
+
+Building on this 64-bit recompile, FormulatePro has now been updated to run natively on Apple Silicon (M1/M2/M3/M4) as well as Intel Macs on modern macOS versions (Catalina through Sequoia).
+
+**GitHub:** [stangri/net.melmac.formulatepro](https://github.com/stangri/net.melmac.formulatepro)
+
+**Mac App Store:** [FormulatePro](https://apps.apple.com/ca/app/formulatepro/id6761020828)
+
+**Install via Homebrew:**
+```
+brew tap stangri/formulatepro
+brew install --cask formulatepro
+```
